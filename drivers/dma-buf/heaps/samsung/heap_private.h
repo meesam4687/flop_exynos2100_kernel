@@ -31,6 +31,7 @@ struct dma_iovm_map {
 	struct device *dev;
 	struct sg_table table;
 	unsigned long attrs;
+	enum dma_data_direction direction;
 	unsigned int mapcnt;
 };
 
